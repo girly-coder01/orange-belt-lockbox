@@ -20,6 +20,27 @@ The dApp showcases end-to-end smart contract interaction with quality engineerin
 
 ---
 
+### Live Demo
+
+> 🔗 **Live URL**: `https://lockbox-lac.vercel.app/`
+
+---
+
+## Demo
+
+### Demo Video
+
+> 🎬 **Video URL**: `https://www.loom.com/share/e7dcc3ab155d4d28b03743a51fcda8d9`
+
+The demo video covers:
+1. Connecting a wallet (Freighter/xBull)
+2. Viewing vault dashboard with loading states
+3. Depositing XLM with transaction progress
+4. Setting a timelock
+5. Attempting withdrawal during lock (shows error)
+6. Withdrawing after lock expires
+7. Viewing activity feed
+
 ## Screenshots
 ![LockBox](screenshots/lockbox-2.png) 
 ![LockBox](screenshots/lockbox-main.png) 
@@ -291,26 +312,6 @@ npx vercel --prod
 
 The project includes `vercel.json` for SPA routing.
 
-### Live Demo
-
-> 🔗 **Live URL**: `https://orange-belt-lockbox.vercel.app/`
-
----
-
-## Demo
-
-### Demo Video
-
-> 🎬 **Video URL**: ``
-
-The demo video covers:
-1. Connecting a wallet (Freighter/xBull)
-2. Viewing vault dashboard with loading states
-3. Depositing XLM with transaction progress
-4. Setting a timelock
-5. Attempting withdrawal during lock (shows error)
-6. Withdrawing after lock expires
-7. Viewing activity feed
 
 ### Screenshots
 
@@ -337,7 +338,7 @@ The demo video covers:
 - [x] **3+ meaningful commits**
   - Initial scaffold, contract + services, UI + tests
 - [x] **Live demo on Vercel**
-  - `https://orange-belt-lockbox.vercel.app/`
+  - `https://lockbox-lac.vercel.app/`
 - [x] **Screenshot of passing tests**
   - Added to `screenshots/`
 
